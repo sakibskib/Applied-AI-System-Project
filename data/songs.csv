@@ -1,11 +1,21 @@
-id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
-1,Sunrise City,Neon Echo,pop,happy,0.82,118,0.84,0.79,0.18
-2,Midnight Coding,LoRoom,lofi,chill,0.42,78,0.56,0.62,0.71
-3,Storm Runner,Voltline,rock,intense,0.91,152,0.48,0.66,0.10
-4,Library Rain,Paper Lanterns,lofi,chill,0.35,72,0.60,0.58,0.86
-5,Gym Hero,Max Pulse,pop,intense,0.93,132,0.77,0.88,0.05
-6,Spacewalk Thoughts,Orbit Bloom,ambient,chill,0.28,60,0.65,0.41,0.92
-7,Coffee Shop Stories,Slow Stereo,jazz,relaxed,0.37,90,0.71,0.54,0.89
-8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22
-9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78
-10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35
+id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness,popularity,release_decade,mood_tag
+1,Sunrise City,Neon Echo,pop,happy,0.82,118,0.84,0.79,0.18,78,2020s,euphoric
+2,Midnight Coding,LoRoom,lofi,chill,0.42,78,0.56,0.62,0.71,45,2020s,focused
+3,Storm Runner,Voltline,rock,intense,0.91,152,0.48,0.66,0.10,62,2010s,aggressive
+4,Library Rain,Paper Lanterns,lofi,chill,0.35,72,0.60,0.58,0.86,38,2020s,peaceful
+5,Gym Hero,Max Pulse,pop,intense,0.93,132,0.77,0.88,0.05,85,2020s,pumped
+6,Spacewalk Thoughts,Orbit Bloom,ambient,chill,0.28,60,0.65,0.41,0.92,29,2010s,dreamy
+7,Coffee Shop Stories,Slow Stereo,jazz,relaxed,0.37,90,0.71,0.54,0.89,41,2010s,cozy
+8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22,56,2020s,nostalgic
+9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78,52,2020s,focused
+10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35,71,2020s,euphoric
+11,Golden Hour Drive,Velvet Roads,r&b,romantic,0.61,95,0.78,0.72,0.44,67,2020s,romantic
+12,Bass District,Ctrl+Z,electronic,energetic,0.88,140,0.55,0.91,0.04,74,2020s,pumped
+13,Rainy Afternoon,The Hollow Keys,classical,melancholic,0.22,58,0.38,0.24,0.97,33,2010s,melancholic
+14,Broke Free,Crescent Sound,hip-hop,uplifting,0.79,102,0.82,0.84,0.12,81,2020s,uplifting
+15,Wildflower Fade,Sunstone,country,nostalgic,0.49,108,0.74,0.63,0.81,55,2010s,nostalgic
+16,Shatter Glass,Iron Shelf,metal,intense,0.96,168,0.33,0.58,0.06,47,2010s,aggressive
+17,Neon Memories,Parallax,synthwave,nostalgic,0.68,116,0.62,0.77,0.19,59,2020s,nostalgic
+18,Still Water,Hana Blue,ambient,melancholic,0.18,52,0.44,0.30,0.95,26,2020s,melancholic
+19,Bounce Theory,Ctrl+Z,electronic,energetic,0.85,128,0.70,0.93,0.03,77,2020s,euphoric
+20,Open Road Hymn,Sunstone,country,relaxed,0.44,96,0.80,0.55,0.88,48,2010s,cozy
