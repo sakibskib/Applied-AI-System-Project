@@ -1,0 +1,148 @@
+VIBEFINDER GENRE KNOWLEDGE BASE
+================================
+This file is used as a second retrieval source alongside the song catalog.
+Each entry describes a genre's characteristics to help the LLM generate
+richer, more accurate explanations.
+
+---
+
+GENRE: pop
+Description: Pop music features polished production, catchy melodies, and broad mainstream appeal. Verses build into memorable choruses designed to stick with the listener.
+Typical energy: 0.65–0.95 (moderate-to-high)
+Typical mood: happy, upbeat, euphoric, uplifting
+Typical BPM: 100–135
+Acousticness: low (heavy production, synthesizers, drum machines)
+Best for: parties, general listening, uplifting commutes, working out
+Similar genres: indie pop, r&b, synthwave (more polished side)
+
+---
+
+GENRE: lofi
+Description: Lo-fi (low fidelity) hip-hop uses intentionally imperfect recordings — tape hiss, vinyl crackle, off-beat samples — layered over slow, gentle beats. It is engineered for sustained, distraction-free focus.
+Typical energy: 0.25–0.55 (low-to-moderate)
+Typical mood: chill, peaceful, focused, nostalgic
+Typical BPM: 65–90
+Acousticness: moderate-to-high (warm, analog textures)
+Best for: studying, late-night coding, reading, relaxed background listening
+Similar genres: ambient, jazz (chilled side)
+
+---
+
+GENRE: rock
+Description: Rock music is built around electric guitars, driving bass lines, and a strong backbeat. It ranges from clean melodic rock to heavy distorted forms, but always carries energy and grit.
+Typical energy: 0.70–0.95 (high)
+Typical mood: intense, energetic, rebellious
+Typical BPM: 110–165
+Acousticness: low (amplified, distorted guitars)
+Best for: workouts, driving, high-energy focus, emotional release
+Similar genres: metal (heavier), indie pop (lighter), electronic (clubbier)
+
+---
+
+GENRE: metal
+Description: Metal pushes rock extremes — heavily distorted guitars, blast-beat drums, aggressive vocals, and tempos that can exceed 160 BPM. It channels raw intensity and catharsis.
+Typical energy: 0.88–0.99 (very high)
+Typical mood: aggressive, intense, powerful
+Typical BPM: 140–200
+Acousticness: very low
+Best for: extreme workouts, venting frustration, adrenaline-seeking listening
+Similar genres: rock, electronic (industrial side)
+
+---
+
+GENRE: ambient
+Description: Ambient music prioritizes texture and atmosphere over melody or rhythm. Slow harmonic shifts and environmental sounds create a sonic backdrop that dissolves into the background without demanding attention.
+Typical energy: 0.10–0.40 (very low)
+Typical mood: chill, peaceful, dreamy, melancholic
+Typical BPM: 45–75
+Acousticness: high (pads, sustained tones, sparse percussion)
+Best for: meditation, deep sleep, background focus, stress relief
+Similar genres: lofi (more rhythmic), classical (more structured)
+
+---
+
+GENRE: jazz
+Description: Jazz is built on improvisation, complex chord changes, and interplay between instruments. It ranges from upbeat swing to slow, brooding ballads, but always carries a warm, human quality.
+Typical energy: 0.30–0.65 (low-to-moderate)
+Typical mood: relaxed, cozy, romantic, nostalgic
+Typical BPM: 80–130
+Acousticness: very high (acoustic piano, upright bass, brushed drums)
+Best for: dinner ambiance, relaxed evenings, coffee shops, romantic settings
+Similar genres: r&b (more rhythmic), classical (more structured), lofi (sampled jazz)
+
+---
+
+GENRE: classical
+Description: Classical music covers centuries of composed works for orchestral instruments. It can be dramatic and intense (Beethoven) or delicate and contemplative (Debussy). The absence of vocals and steady beats makes it uniquely suited for concentration.
+Typical energy: 0.15–0.60 (variable, often low)
+Typical mood: melancholic, peaceful, dramatic, nostalgic
+Typical BPM: 50–140 (highly variable)
+Acousticness: very high (acoustic orchestral instruments)
+Best for: deep study, reading, stress reduction, emotional reflection
+Similar genres: ambient (more abstract), jazz (more improvisational)
+
+---
+
+GENRE: synthwave
+Description: Synthwave draws on 1980s science-fiction soundtracks — analog synthesizers, gated reverb drums, and cinematic arpeggios. It is equal parts nostalgic and futuristic.
+Typical energy: 0.60–0.80 (moderate-to-high)
+Typical mood: nostalgic, moody, cinematic
+Typical BPM: 100–130
+Acousticness: very low (entirely electronic)
+Best for: night drives, creative work, retro gaming, introspective moods
+Similar genres: electronic (dancier), ambient (more atmospheric), pop (more vocal)
+
+---
+
+GENRE: electronic
+Description: Electronic music is defined by synthesized sounds, heavy bass, and machine precision. Sub-genres range from house to techno to EDM, but the hallmark is engineered energy designed to move bodies.
+Typical energy: 0.80–0.97 (very high)
+Typical mood: energetic, euphoric, pumped
+Typical BPM: 120–145
+Acousticness: very low
+Best for: dancing, intense workouts, clubs, high-focus productivity
+Similar genres: pop (more melodic), rock (more organic), synthwave (more retro)
+
+---
+
+GENRE: hip-hop
+Description: Hip-hop centers on rhythmic spoken-word vocals (rapping) over sampled or produced beats. It combines storytelling, social commentary, and groove in equal measure.
+Typical energy: 0.65–0.85 (moderate-to-high)
+Typical mood: uplifting, confident, energetic
+Typical BPM: 85–110
+Acousticness: low (sample-based production)
+Best for: commutes, motivation, social listening, workouts
+Similar genres: r&b (more melodic), electronic (more club-focused), lofi (sampled from same tradition)
+
+---
+
+GENRE: r&b
+Description: R&B (Rhythm and Blues) blends soul vocals, melodic hooks, and groove-driven production. Modern R&B leans into lush harmonies and romantic lyric themes.
+Typical energy: 0.55–0.80 (moderate)
+Typical mood: romantic, smooth, uplifting
+Typical BPM: 85–115
+Acousticness: moderate (live instruments + production blend)
+Best for: relaxed evenings, romantic settings, smooth background listening
+Similar genres: hip-hop (more rhythmic), jazz (more acoustic), pop (more mainstream)
+
+---
+
+GENRE: country
+Description: Country music blends folk storytelling with twangy guitars, fiddles, and lyrics about everyday life, love, and loss. Acoustic instruments dominate even in produced recordings.
+Typical energy: 0.40–0.65 (low-to-moderate)
+Typical mood: nostalgic, relaxed, cozy, romantic
+Typical BPM: 88–115
+Acousticness: high (acoustic guitar, fiddle, pedal steel)
+Best for: road trips, relaxed evenings, campfire settings, winding down
+Similar genres: jazz (acoustic warmth), r&b (storytelling overlap), folk/ambient
+
+---
+
+GENRE: indie pop
+Description: Indie pop sits between mainstream pop and alternative — melodic and accessible, but with a more intimate, DIY production aesthetic. It often feels bright, personal, and slightly wistful.
+Typical energy: 0.60–0.80 (moderate-to-high)
+Typical mood: happy, romantic, nostalgic, euphoric
+Typical BPM: 105–130
+Acousticness: low-to-moderate (mixed production)
+Best for: daytime listening, upbeat creative work, sunny playlists
+Similar genres: pop (more mainstream), r&b (more soulful), synthwave (more electronic)

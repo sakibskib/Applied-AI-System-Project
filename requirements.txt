@@ -1,4 +1,6 @@
+google-genai
 pandas
 pytest
+python-dotenv
 streamlit
 tabulate

@@ -1,0 +1,9 @@
+2026-04-27 01:09:49,256 [WARNING] [Guardrail:Input] Rejected — Query is too short. Please be more descriptive about your music taste.
+2026-04-27 01:09:49,257 [WARNING] [Guardrail:Input] Rejected — Query contains disallowed patterns. Please ask about music recommendations.
+2026-04-27 01:17:40,339 [WARNING] [Guardrail:Input] Rejected — Query is too short. Please be more descriptive about your music taste.
+2026-04-27 01:17:40,341 [WARNING] [Guardrail:Input] Rejected — Query contains disallowed patterns. Please ask about music recommendations.
+2026-04-27 01:22:27,004 [WARNING] [Guardrail:Input] Rejected — Query is too short. Please be more descriptive about your music taste.
+2026-04-27 01:22:27,005 [WARNING] [Guardrail:Input] Rejected — Query contains disallowed patterns. Please ask about music recommendations.
+2026-04-27 01:23:29,083 [WARNING] [Guardrail:Input] Rejected — Query is too short. Please be more descriptive about your music taste.
+2026-04-27 01:25:36,172 [WARNING] [Guardrail:Input] Rejected — Query is too short. Please be more descriptive about your music taste.
+2026-04-27 01:25:36,173 [WARNING] [Guardrail:Input] Rejected — Query contains disallowed patterns. Please ask about music recommendations.
